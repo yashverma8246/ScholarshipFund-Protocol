@@ -63,18 +63,6 @@ We envision a future where every talented student, regardless of their economic 
 Contact ID: ST2MMWNKAKMJXK73QKVSWR6EZVNCBSWTFKXREY9HH.ScholarshipFundProtocol
 ![alt text](image.png)
 
-### Mainnet Deployment
-- **Contract Address**: `[To be deployed]`
-- **Token Address**: `[To be deployed]`
-- **Deployment Block**: `[To be updated]`
-- **Deployer**: `[To be updated]`
-
-### Testnet Deployment
-- **Contract Address**: `[To be deployed]`
-- **Token Address**: `[To be deployed]`
-- **Network**: Stacks Testnet
-- **Deployment Block**: `[To be updated]`
-
 ---
 
 ## Getting Started
